@@ -1,9 +1,34 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.5">
   <diagram name="Page-1" id="J8z7kXkosZmV8bmLveyo">
-    <mxGraphModel dx="1073" dy="761" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="894" dy="634" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
-        <mxCell id="1" parent="0" />
+        <mxCell id="1" style="" parent="0" />
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-22" value="&lt;span&gt;&lt;font face=&quot;Oxanium&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=Oxanium&quot; style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Data Ingestion&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;opacity=50;align=center;verticalAlign=top;arcSize=27;fontFamily=Helvetica;fontSize=12;fontColor=#666666;labelBackgroundColor=none;fillColor=#E6FFCC;strokeColor=none;textOpacity=70;" vertex="1" parent="1">
+          <mxGeometry x="50" y="70" width="730" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-1" value="Blocks" style="" parent="0" />
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;curved=1;endArrow=blockThin;endFill=1;strokeWidth=2;strokeColor=#808080;shadow=1;" edge="1" parent="W6e5a_CQvAZHh690_Jrs-1" source="W6e5a_CQvAZHh690_Jrs-5" target="W6e5a_CQvAZHh690_Jrs-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-5" value="&lt;font style=&quot;color: rgb(77, 77, 77);&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=Oxanium&quot;&gt;&lt;b&gt;Loading&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;shadow=1;fillColor=#B3FF66;arcSize=27;opacity=70;textShadow=0;fontFamily=Oxanium;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DOxanium;textOpacity=80;" vertex="1" parent="W6e5a_CQvAZHh690_Jrs-1">
+          <mxGeometry x="70" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-21" value="" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shadow=1;strokeColor=#808080;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=default;endArrow=blockThin;endFill=1;" edge="1" parent="W6e5a_CQvAZHh690_Jrs-1" source="W6e5a_CQvAZHh690_Jrs-10" target="W6e5a_CQvAZHh690_Jrs-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-10" value="&lt;font style=&quot;color: rgb(77, 77, 77);&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=Oxanium&quot;&gt;&lt;b&gt;Indexing&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;shadow=1;fillColor=#99FFCC;arcSize=27;opacity=70;fontFamily=Oxanium;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DOxanium;textOpacity=80;" vertex="1" parent="W6e5a_CQvAZHh690_Jrs-1">
+          <mxGeometry x="260" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-18" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;shadow=1;strokeColor=#666666;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=default;endArrow=blockThin;endFill=1;" edge="1" parent="W6e5a_CQvAZHh690_Jrs-1" source="W6e5a_CQvAZHh690_Jrs-11" target="W6e5a_CQvAZHh690_Jrs-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-11" value="&lt;b&gt;&lt;font style=&quot;color: rgb(77, 77, 77);&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=Oxanium&quot;&gt;Vectorizing&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;shadow=1;fillColor=#FFCC99;arcSize=27;opacity=70;fontFamily=Oxanium;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DOxanium;textOpacity=80;" vertex="1" parent="W6e5a_CQvAZHh690_Jrs-1">
+          <mxGeometry x="440" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W6e5a_CQvAZHh690_Jrs-12" value="&lt;b&gt;&lt;font style=&quot;color: rgb(77, 77, 77);&quot;&gt;Storing&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;shadow=1;fillColor=#99CCFF;arcSize=27;opacity=70;fontFamily=Oxanium;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DOxanium;textOpacity=80;" vertex="1" parent="W6e5a_CQvAZHh690_Jrs-1">
+          <mxGeometry x="630" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
