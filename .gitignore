@@ -3,6 +3,9 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+#exclude pdf files
+*.pdf 
+
 # C extensions
 *.so
 

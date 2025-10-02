@@ -9,10 +9,6 @@ RUN apt-get update && apt-get install -y \
     git \
     && rm -rf /var/lib/apt/lists/*
 
-# Install uv
-RUN curl -LsSf https://astral.sh/uv/install.sh | sh
-ENV PATH="/root/.cargo/bin:${PATH}"
-
 # Copy project files
 COPY pyproject.toml ./
 COPY README.md ./
@@ -20,8 +16,8 @@ COPY README.md ./
 # Copy source code
 COPY src/ ./src/
 
-# Install dependencies using uv
-RUN uv pip install --system -e .
+# Install dependencies using pip
+RUN pip install -e .
 
 # Create necessary directories
 RUN mkdir -p /app/uploads /app/models

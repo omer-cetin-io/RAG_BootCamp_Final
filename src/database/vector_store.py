@@ -1,10 +1,11 @@
 """Vector store operations using pgvector"""
 
+import json
 import logging
 from typing import Any
 
 import numpy as np
-from psycopg2.extras import RealDictCursor
+from psycopg2.extras import Json, RealDictCursor
 
 from ..config import settings
 from .connection import get_db_connection
@@ -28,7 +29,7 @@ class VectorStore:
                     VALUES (%s, %s, %s)
                     RETURNING id
                     """,
-                    (filename, content, metadata),
+                    (filename, content, Json(metadata) if metadata else None),
                 )
                 doc_id = cur.fetchone()[0]
                 conn.commit()
@@ -56,7 +57,7 @@ class VectorStore:
                         VALUES (%s, %s, %s, %s, %s)
                         RETURNING id
                         """,
-                        (document_id, chunk, idx, embedding.tolist(), meta),
+                        (document_id, chunk, idx, embedding.tolist(), Json(meta) if meta else None),
                     )
                     chunk_ids.append(cur.fetchone()[0])
                 conn.commit()
